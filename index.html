@@ -79,7 +79,9 @@
                     Full-stack <span class="sep">·</span> Enterprise integrations</p>
                 <h1>I build AI-powered systems that <span class="accent-text">ship to real clients.</span></h1>
                 <p class="hero-desc">I architected, built and deployed <strong>ReviewPoint</strong>, a client-facing
-                    access governance platform that is live in production with six enterprise integrations. I also
+                    access governance platform that is live in production with six enterprise integrations. In a
+                    5-member team, I built core modules of an <strong>AI Discovery &amp; Risk Platform</strong> that
+                    finds the AI a company runs and scores its risk. I also
                     ship LLM tools that run on local inference, so data never leaves the environment.</p>
                 <div class="hero-role"><span class="pulse"></span> Currently: AI Intern @ Sennovate</div>
                 <div class="hero-buttons">
@@ -192,9 +194,58 @@
                     </div>
                 </article>
 
-                <!-- 02 Ansible Failure Whisperer -->
+                <!-- 02 AI Discovery & Risk Platform -->
                 <article class="feature-card reveal">
                     <div class="feature-index">02</div>
+                    <div class="feature-body">
+                        <div class="proj-awards">
+                            <span class="badge badge-emerald"><i class="fa-solid fa-circle-check"></i> In production - client trial</span>
+                        </div>
+                        <h3>AI Discovery &amp; Risk Platform</h3>
+                        <p class="feature-tagline">AI security and risk scoring</p>
+                        <p class="lead-line">An AI security platform that finds the AI tools, agents and MCP servers a
+                            company is using and scores the risk of each one. Most companies can't see the AI running
+                            across their business - unapproved AI apps, agents with too much access, and connectors
+                            that quietly reach sensitive data.</p>
+                        <div class="glance">
+                            <p class="glance-title">At a glance</p>
+                            <dl>
+                                <dt>Role</dt><dd>Built core modules in a 5-member team</dd>
+                                <dt>Stack</dt><dd>Python, FastAPI, Celery, PostgreSQL, pgvector, Next.js, React, Docker, Azure OpenAI, Vertex AI, GitHub Actions</dd>
+                            </dl>
+                            <ul>
+                                <li>Multi-agent trust graph - finds hidden privilege-escalation paths where an AI agent
+                                    reaches sensitive data through other agents or MCP servers, shown in an interactive
+                                    blast-radius graph</li>
+                                <li>LLM layer - added Azure OpenAI and Vertex AI support, and a per-scan cost cap that
+                                    blocks any LLM call it can't price, enforced across distributed workers</li>
+                                <li>Security hardening - blocked SSRF and cross-tenant data access, with regression
+                                    tests across 11 API routes</li>
+                                <li>Signed collector appliance - a compiled, distroless build with an Ed25519-signed
+                                    licence check and Cosign-signed CI, so collectors run inside the customer's own
+                                    environment</li>
+                                <li>Collectors for Microsoft 365 audit logs, Snowflake and Salesforce that turn raw
+                                    evidence into scored security findings</li>
+                                <li>HMAC-signed webhooks with retries and a circuit breaker for drift alerts</li>
+                            </ul>
+                        </div>
+                        <div class="feature-meta">
+                            <span class="chip">24 merged PRs</span>
+                            <span class="chip">380+ automated tests</span>
+                            <span class="chip">6,300+ passing tests in the full suite</span>
+                        </div>
+                        <div class="feature-actions">
+                            <span class="feature-status"><i class="fa-solid fa-lock"></i> Private - company project</span>
+                        </div>
+                    </div>
+                    <div class="feature-aside">
+                        <span class="feature-status">Sennovate · 2026</span>
+                    </div>
+                </article>
+
+                <!-- 03 Ansible Failure Whisperer -->
+                <article class="feature-card reveal">
+                    <div class="feature-index">03</div>
                     <div class="feature-body">
                         <div class="proj-awards">
                             <span class="badge badge-accent"><i class="fa-solid fa-lock"></i> Local LLM · data stays on-prem</span>
@@ -227,9 +278,9 @@
                     </div>
                 </article>
 
-                <!-- 03 Decisio -->
+                <!-- 04 Decisio -->
                 <article class="feature-card reveal">
-                    <div class="feature-index">03</div>
+                    <div class="feature-index">04</div>
                     <div class="feature-body">
                         <div class="proj-awards">
                             <span class="badge badge-violet"><i class="fa-solid fa-trophy"></i> Top 10 of 1,500+</span>
@@ -437,6 +488,14 @@
                             <div class="timeline-highlight">
                                 <span class="num">02</span>
                                 <div>
+                                    <strong>AI Discovery &amp; Risk Platform</strong>
+                                    <p>Built core modules in a 5-member team, including the multi-agent trust graph,
+                                        LLM cost controls, security hardening and a signed collector appliance.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-highlight">
+                                <span class="num">03</span>
+                                <div>
                                     <strong>Ansible Failure Whisperer</strong>
                                     <p>Built an LLM diagnostics tool that explains Ansible/AWX failures in plain
                                         English, running on local inference (Qwen 3.5B) so no data leaves the
@@ -444,7 +503,7 @@
                                 </div>
                             </div>
                             <div class="timeline-highlight">
-                                <span class="num">03</span>
+                                <span class="num">04</span>
                                 <div>
                                     <strong>AI for SOC/NOC</strong>
                                     <p>Evaluated LLMs, RAG and prompt engineering for alert prioritization and
